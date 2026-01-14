@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tambah Buku</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1 class="title">TABEL LAGU</h1>
+    <form method="post" class="form">
+        <label>lagu:</label>
+        <input type="text" name="judul lagu" required>
+        <label>rilis:</label>
+        <input type="text" name="tanggal rilis" required>
+        <div class="form-actions">
+            <button type="submit" class="btn primary">Simpan</button>
+            <a href="{{ url_for('index') }}"><button type="button" class="btn">Kembali</button></a>
+        </div>
+    </form>
+</div>
+</body>
+</html>
